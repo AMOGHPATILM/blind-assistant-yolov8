@@ -1,0 +1,16 @@
+# Core detection & video
+ultralytics>=8.3.0
+opencv-python>=4.10.0
+numpy>=2.0.0
+pillow>=10.0.0
+
+# Metric depth estimation (Depth Anything V2 Metric Small)
+transformers>=4.45.0
+accelerate>=1.0.0
+safetensors>=0.4.0
+
+# Optional local LLM summarization (only needed with --llm)
+ollama>=0.5.0
+
+# PyTorch with CUDA 11.8 (install separately if creating a fresh venv):
+# pip install torch torchvision --index-url https://download.pytorch.org/whl/cu118

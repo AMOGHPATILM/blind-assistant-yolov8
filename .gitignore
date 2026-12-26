@@ -1,0 +1,21 @@
+# Virtual environments
+yolov8_env/
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Local outputs & temp files
+results/
+runs/
+*.log
+
+# Environment variables / secrets
+.env
+.env.*
